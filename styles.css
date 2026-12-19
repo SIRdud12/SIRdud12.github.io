@@ -51,44 +51,80 @@ body {
   transition: background-color 0.25s ease, color 0.25s ease;
 }
 
-.bg-grid {
+.bg-aurora {
   position: fixed;
   inset: 0;
-  z-index: -2;
-  background-image:
-    linear-gradient(to right, rgba(148, 163, 184, 0.05) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(148, 163, 184, 0.05) 1px, transparent 1px);
-  background-size: 40px 40px;
-  mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, #000 50%, transparent 100%);
+  z-index: -1;
+  pointer-events: none;
+  overflow: hidden;
 }
 
 .bg-glow {
-  position: fixed;
+  position: absolute;
   border-radius: 50%;
-  filter: blur(110px);
-  z-index: -1;
-  pointer-events: none;
-  opacity: 0.22;
+  filter: blur(115px);
+  opacity: 0.25;
+  will-change: transform;
 }
 
 .bg-glow-1 {
-  width: 520px;
+  width: 600px;
   height: 520px;
-  top: -180px;
+  top: -190px;
   right: -120px;
   background: var(--accent);
+  animation: auroraDrift1 14s ease-in-out infinite alternate;
 }
 
 .bg-glow-2 {
-  width: 440px;
-  height: 440px;
-  bottom: 10%;
-  left: -160px;
+  width: 520px;
+  height: 480px;
+  bottom: 4%;
+  left: -170px;
   background: var(--accent-2);
+  animation: auroraDrift2 16s ease-in-out infinite alternate;
+}
+
+.bg-glow-3 {
+  width: 440px;
+  height: 360px;
+  top: 28%;
+  left: 36%;
+  background: #2dd4bf;
+  opacity: 0.13;
+  animation: auroraDrift3 18s ease-in-out infinite alternate;
+}
+
+.bg-waves {
+  position: absolute;
+  top: 64px;
+  left: 0;
+  width: 100%;
+  height: 420px;
+  opacity: 0.85;
+}
+
+@keyframes auroraDrift1 {
+  0%   { transform: translate(0, 0) scale(1); }
+  100% { transform: translate(-50px, 32px) scale(1.12); }
+}
+
+@keyframes auroraDrift2 {
+  0%   { transform: translate(0, 0) scale(1); }
+  100% { transform: translate(45px, -28px) scale(1.1); }
+}
+
+@keyframes auroraDrift3 {
+  0%   { transform: translate(0, 0) scale(1); }
+  100% { transform: translate(-30px, 24px) scale(1.08); }
 }
 
 [data-theme="light"] .bg-glow {
-  opacity: 0.1;
+  opacity: 0.11;
+}
+
+[data-theme="light"] .bg-waves {
+  opacity: 0.45;
 }
 
 .container {

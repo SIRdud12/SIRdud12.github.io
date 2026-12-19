@@ -18,9 +18,28 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="bg-grid" aria-hidden="true"></div>
-  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
-  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+  <div class="bg-aurora" aria-hidden="true">
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+    <div class="bg-glow bg-glow-3"></div>
+    <svg class="bg-waves" viewBox="0 0 1440 420" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="siteWave1" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+          <stop offset="35%" stop-color="#38BDF8" stop-opacity="0.32"/>
+          <stop offset="70%" stop-color="#818CF8" stop-opacity="0.35"/>
+          <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0"/>
+        </linearGradient>
+        <linearGradient id="siteWave2" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="#818CF8" stop-opacity="0"/>
+          <stop offset="50%" stop-color="#2DD4BF" stop-opacity="0.24"/>
+          <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+        </linearGradient>
+      </defs>
+      <path d="M0,330 C320,250 560,360 920,240 C1160,160 1320,190 1440,120" fill="none" stroke="url(#siteWave1)" stroke-width="2"/>
+      <path d="M0,380 C380,310 680,250 1020,295 C1240,325 1360,240 1440,210" fill="none" stroke="url(#siteWave2)" stroke-width="1.5"/>
+    </svg>
+  </div>
 
   <header class="navbar">
     <div class="container nav-inner">
